@@ -11,4 +11,4 @@ HOW TO RUN
 Unfortunately running it right now requires Windows. To run go to my itch.io page https://reeve-d.itch.io/project-jeff , download document, then extract all, and run the .exe file. Thats it!!!
 
 Update 1 - So far the main UI is all completed. I have made a short story for lolz and tuturiol page. Unfortunately no levels yet but movement and spaceship design, boost mechanics and sounds for spaceship are mainly done. I also made a bolt pickup which im planning to add 3 per level for little challenge. Slow progress as im still learning and not asking AI to hardcarry. Bless.
-Update 2 - Not much added, I changed the look of tiles using shaders which took me a while to make. I made a spike system which I am yet to integrate and I worked on a boost system so you don't just have an infinate amount.
+Update 2 - I have finished the first level. I have made a boost amount system, so each level has a limited amount of boost and once you run out, no more boosting anymore. finishing the level takes you to the main menu and there is a settings button which you can use to go back to the main menu if u ever get stuck.
